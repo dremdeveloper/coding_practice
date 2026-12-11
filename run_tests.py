@@ -2,9 +2,9 @@
 # -*- coding: utf-8 -*-
 """코딩 실습 테스트
 
-  python3 run_tests.py                    # 전체
+  python3 run_tests.py                    # 전체: 정답 코드 채점과 시작 코드 확인
   python3 run_tests.py 05장               # 이름에 '05장'이 들어간 문제만
-  python3 run_tests.py 실전02_괄호 --src my.c   # 한 문제를 내 코드로
+  python3 run_tests.py 실전02_괄호 --src my.c   # 한 문제를 내 코드로(시작 코드 확인은 건너뜀)
 """
 import argparse, glob, os, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -54,6 +54,41 @@ def diff(got, exp):
     return ''
 
 
+def check_starter(folder):
+    """시작 코드가 컴파일되고 시간 안에 끝나는지 확인한다.
+    실전 문제는 실행 오류 없이 끝나야 하고, 모든 케이스를 통과하면 안 된다(정답이 들어 있다는 뜻)."""
+    src = os.path.join(folder, 'starter.c')
+    if not os.path.exists(src):
+        return False, '시작 코드 없음'
+    practice = os.path.basename(folder).startswith('실전')
+    if practice:
+        ins = sorted(glob.glob(os.path.join(folder, 'tests', '*.in')), key=lambda p: int(os.path.basename(p)[:-3]))
+    else:
+        inp = os.path.join(folder, 'input.txt')
+        ins = [inp if os.path.exists(inp) else None]
+    all_pass = True
+    with tempfile.TemporaryDirectory() as wd:
+        for i in ins:
+            st, out, rc = run_one(src, open(i, encoding='utf-8').read() if i else '', wd)
+            if st == 'CE': return False, '시작 코드 컴파일 오류\n' + out.strip()
+            if st == 'TLE': return False, '시작 코드 시간 초과'
+            if not practice: return True, ''
+            if rc: return False, f'시작 코드 실행 오류(케이스 {os.path.basename(i)[:-3]}, 종료 코드 {rc})'
+            if norm(out) != norm(open(i[:-3] + '.out', encoding='utf-8').read()): all_pass = False
+    if all_pass: return False, '시작 코드가 모든 케이스를 통과함(정답이 들어 있음)'
+    return True, ''
+
+
+def check_all(folder, src=None):
+    ok, msg = check(folder, src)
+    if src or not ok:
+        return ok, msg
+    sok, smsg = check_starter(folder)
+    if not sok:
+        return False, smsg
+    return True, msg + ' · 시작 코드 확인'
+
+
 def check(folder, src=None):
     name = os.path.basename(folder)
     src = src or os.path.join(folder, 'solution.c')
@@ -94,7 +129,7 @@ def main():
     if a.src and len(folders) != 1: sys.exit('--src를 쓸 때는 문제가 하나만 걸리도록 이름을 적어 주세요.')
     print(f'컴파일러: {CC} {" ".join(FLAGS)}')
     with ThreadPoolExecutor(os.cpu_count() or 2) as ex:
-        res = list(ex.map(lambda d: check(d, a.src and os.path.abspath(a.src)), folders))
+        res = list(ex.map(lambda d: check_all(d, a.src and os.path.abspath(a.src)), folders))
     bad = 0
     for d, (ok, msg) in zip(folders, res):
         print(f'[{"통과" if ok else "실패"}] {os.path.relpath(d, ROOT)}: {msg}')
