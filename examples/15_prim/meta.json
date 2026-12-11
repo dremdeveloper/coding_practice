@@ -1,0 +1,13 @@
+{
+  "id": "15_prim",
+  "kind": "example",
+  "chapter": 15,
+  "chapter_title": "그리디",
+  "file": "15_prim.c",
+  "title": "prim",
+  "site_label": "15장 그리디 › 책 예제 · prim",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "find_nearest_vertex, prim"
+}

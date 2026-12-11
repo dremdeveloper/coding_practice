@@ -1,0 +1,13 @@
+{
+  "id": "06_linked_list_queue",
+  "kind": "example",
+  "chapter": 6,
+  "chapter_title": "큐",
+  "file": "06_linked_list_queue.c",
+  "title": "linked_list_queue",
+  "site_label": "06장 큐 › 책 예제 · linked_list_queue",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "isEmpty, enqueue, dequeue"
+}

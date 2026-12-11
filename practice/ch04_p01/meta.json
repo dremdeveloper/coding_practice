@@ -1,0 +1,14 @@
+{
+  "id": "ch04_p01",
+  "kind": "practice",
+  "chapter": 4,
+  "chapter_title": "연결 리스트",
+  "number": 1,
+  "title": "다항식 덧셈하기",
+  "site_label": "04장 연결 리스트 › 실전 문제 01 · 다항식 덧셈하기",
+  "public_cases": 1,
+  "hidden_cases": 6,
+  "compare": "줄 끝 공백과 마지막 빈 줄만 무시",
+  "time_limit_sec": 3,
+  "output_limit_kb": 64
+}

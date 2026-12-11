@@ -1,0 +1,13 @@
+{
+  "id": "03_sparse_matrix_2d",
+  "kind": "example",
+  "chapter": 3,
+  "chapter_title": "배열의 활용",
+  "file": "03_sparse_matrix_2d.c",
+  "title": "sparse_matrix_2d",
+  "site_label": "03장 배열의 활용 › 책 예제 · sparse_matrix_2d",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "main의 핵심 문장 비우기",
+  "blanked": ""
+}

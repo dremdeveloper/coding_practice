@@ -1,0 +1,13 @@
+{
+  "id": "09_bubble_sort",
+  "kind": "example",
+  "chapter": 9,
+  "chapter_title": "정렬",
+  "file": "09_bubble_sort.c",
+  "title": "bubble_sort",
+  "site_label": "09장 정렬 › 책 예제 · bubble_sort",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "bubbleSort"
+}

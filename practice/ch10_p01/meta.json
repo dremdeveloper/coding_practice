@@ -1,0 +1,14 @@
+{
+  "id": "ch10_p01",
+  "kind": "practice",
+  "chapter": 10,
+  "chapter_title": "그래프",
+  "number": 1,
+  "title": "연결 요소 개수 세기",
+  "site_label": "10장 그래프 › 실전 문제 01 · 연결 요소 개수 세기",
+  "public_cases": 1,
+  "hidden_cases": 6,
+  "compare": "줄 끝 공백과 마지막 빈 줄만 무시",
+  "time_limit_sec": 3,
+  "output_limit_kb": 64
+}

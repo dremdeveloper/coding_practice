@@ -1,0 +1,13 @@
+{
+  "id": "14_pebble",
+  "kind": "example",
+  "chapter": 14,
+  "chapter_title": "동적 계획법",
+  "file": "14_pebble.c",
+  "title": "pebble",
+  "site_label": "14장 동적 계획법 › 책 예제 · pebble",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "compute_dp_step"
+}

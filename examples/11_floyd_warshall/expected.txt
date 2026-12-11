@@ -1,0 +1,6 @@
+Shortest distance table
+  0   5   8   9 
+  6   0   3   4 
+  3   8   0   1 
+  2   7  10   0 
+Path: 2 -> 3 -> 0 -> 1

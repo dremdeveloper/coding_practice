@@ -1,0 +1,13 @@
+{
+  "id": "12_n_queen",
+  "kind": "example",
+  "chapter": 12,
+  "chapter_title": "백트래킹",
+  "file": "12_n_queen.c",
+  "title": "n_queen",
+  "site_label": "12장 백트래킹 › 책 예제 · n_queen",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "solveNQueen"
+}

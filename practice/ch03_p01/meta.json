@@ -1,0 +1,14 @@
+{
+  "id": "ch03_p01",
+  "kind": "practice",
+  "chapter": 3,
+  "chapter_title": "배열의 활용",
+  "number": 1,
+  "title": "희소 행렬 전치하기",
+  "site_label": "03장 배열의 활용 › 실전 문제 01 · 희소 행렬 전치하기",
+  "public_cases": 1,
+  "hidden_cases": 6,
+  "compare": "줄 끝 공백과 마지막 빈 줄만 무시",
+  "time_limit_sec": 3,
+  "output_limit_kb": 64
+}

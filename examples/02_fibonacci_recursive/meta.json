@@ -1,0 +1,13 @@
+{
+  "id": "02_fibonacci_recursive",
+  "kind": "example",
+  "chapter": 2,
+  "chapter_title": "자료구조를 위한 C언어 문법",
+  "file": "02_fibonacci_recursive.c",
+  "title": "fibonacci_recursive",
+  "site_label": "02장 자료구조를 위한 C언어 문법 › 책 예제 · fibonacci_recursive",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "fibonacci"
+}

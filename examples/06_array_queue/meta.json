@@ -1,0 +1,13 @@
+{
+  "id": "06_array_queue",
+  "kind": "example",
+  "chapter": 6,
+  "chapter_title": "큐",
+  "file": "06_array_queue.c",
+  "title": "array_queue",
+  "site_label": "06장 큐 › 책 예제 · array_queue",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "isEmpty, isFull, enqueue, dequeue"
+}

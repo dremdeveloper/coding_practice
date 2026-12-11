@@ -1,0 +1,13 @@
+{
+  "id": "02_struct_member",
+  "kind": "example",
+  "chapter": 2,
+  "chapter_title": "자료구조를 위한 C언어 문법",
+  "file": "02_struct_member.c",
+  "title": "struct_member",
+  "site_label": "02장 자료구조를 위한 C언어 문법 › 책 예제 · struct_member",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "완성 코드 그대로(실행해 보는 예제)",
+  "blanked": ""
+}

@@ -1,0 +1,13 @@
+{
+  "id": "07_binary_search_tree",
+  "kind": "example",
+  "chapter": 7,
+  "chapter_title": "트리",
+  "file": "07_binary_search_tree.c",
+  "title": "binary_search_tree",
+  "site_label": "07장 트리 › 책 예제 · binary_search_tree",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "insert, search"
+}

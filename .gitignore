@@ -1,0 +1,3 @@
+*.out.tmp
+a.out
+__pycache__/

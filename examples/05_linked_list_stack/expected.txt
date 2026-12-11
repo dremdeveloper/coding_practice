@@ -1,0 +1,5 @@
+isEmpty: 0
+Pop: 3
+Pop: 1
+isEmpty: 1
+Error: Stack underflow

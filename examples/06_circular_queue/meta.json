@@ -1,0 +1,13 @@
+{
+  "id": "06_circular_queue",
+  "kind": "example",
+  "chapter": 6,
+  "chapter_title": "큐",
+  "file": "06_circular_queue.c",
+  "title": "circular_queue",
+  "site_label": "06장 큐 › 책 예제 · circular_queue",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "isEmpty, isFull, enqueue, dequeue"
+}

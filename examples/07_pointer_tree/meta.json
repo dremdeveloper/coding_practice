@@ -1,0 +1,13 @@
+{
+  "id": "07_pointer_tree",
+  "kind": "example",
+  "chapter": 7,
+  "chapter_title": "트리",
+  "file": "07_pointer_tree.c",
+  "title": "pointer_tree",
+  "site_label": "07장 트리 › 책 예제 · pointer_tree",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "printNode"
+}

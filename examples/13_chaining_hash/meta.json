@@ -1,0 +1,13 @@
+{
+  "id": "13_chaining_hash",
+  "kind": "example",
+  "chapter": 13,
+  "chapter_title": "해시",
+  "file": "13_chaining_hash.c",
+  "title": "chaining_hash",
+  "site_label": "13장 해시 › 책 예제 · chaining_hash",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "insert, search"
+}

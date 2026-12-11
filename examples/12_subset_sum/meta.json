@@ -1,0 +1,13 @@
+{
+  "id": "12_subset_sum",
+  "kind": "example",
+  "chapter": 12,
+  "chapter_title": "백트래킹",
+  "file": "12_subset_sum.c",
+  "title": "subset_sum",
+  "site_label": "12장 백트래킹 › 책 예제 · subset_sum",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "subsetSum"
+}

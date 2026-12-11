@@ -1,0 +1,13 @@
+{
+  "id": "11_dijkstra",
+  "kind": "example",
+  "chapter": 11,
+  "chapter_title": "최단 경로",
+  "file": "11_dijkstra.c",
+  "title": "dijkstra",
+  "site_label": "11장 최단 경로 › 책 예제 · dijkstra",
+  "judge": "compare",
+  "stdin": "input.txt",
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "findMinVertex, relax, dijkstra"
+}

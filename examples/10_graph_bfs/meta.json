@@ -1,0 +1,13 @@
+{
+  "id": "10_graph_bfs",
+  "kind": "example",
+  "chapter": 10,
+  "chapter_title": "그래프",
+  "file": "10_graph_bfs.c",
+  "title": "graph_bfs",
+  "site_label": "10장 그래프 › 책 예제 · graph_bfs",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "bfs"
+}

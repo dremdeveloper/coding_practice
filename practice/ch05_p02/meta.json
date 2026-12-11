@@ -1,0 +1,14 @@
+{
+  "id": "ch05_p02",
+  "kind": "practice",
+  "chapter": 5,
+  "chapter_title": "스택",
+  "number": 2,
+  "title": "괄호 유효성 검사하기",
+  "site_label": "05장 스택 › 실전 문제 02 · 괄호 유효성 검사하기",
+  "public_cases": 1,
+  "hidden_cases": 6,
+  "compare": "줄 끝 공백과 마지막 빈 줄만 무시",
+  "time_limit_sec": 3,
+  "output_limit_kb": 64
+}

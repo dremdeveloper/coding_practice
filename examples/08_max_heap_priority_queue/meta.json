@@ -1,0 +1,14 @@
+{
+  "id": "08_max_heap_priority_queue",
+  "kind": "example",
+  "chapter": 8,
+  "chapter_title": "우선순위 큐와 힙",
+  "file": "08_max_heap_priority_queue.c",
+  "title": "max_heap_priority_queue",
+  "site_label": "08장 우선순위 큐와 힙 › 책 예제 · max_heap_priority_queue",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "max_heapify, build_max_heap, insert, extract_max",
+  "note": "원고의 max_heap.c와 priority_queue.c를 원고 설명대로 이어 붙인 한 문항입니다."
+}

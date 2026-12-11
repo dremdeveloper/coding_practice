@@ -1,0 +1,13 @@
+{
+  "id": "06_modulo_index",
+  "kind": "example",
+  "chapter": 6,
+  "chapter_title": "큐",
+  "file": "06_modulo_index.c",
+  "title": "modulo_index",
+  "site_label": "06장 큐 › 책 예제 · modulo_index",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "main의 핵심 문장 비우기",
+  "blanked": ""
+}

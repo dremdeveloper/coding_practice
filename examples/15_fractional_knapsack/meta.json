@@ -1,0 +1,13 @@
+{
+  "id": "15_fractional_knapsack",
+  "kind": "example",
+  "chapter": 15,
+  "chapter_title": "그리디",
+  "file": "15_fractional_knapsack.c",
+  "title": "fractional_knapsack",
+  "site_label": "15장 그리디 › 책 예제 · fractional_knapsack",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "fractional_knapsack"
+}

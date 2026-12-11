@@ -1,0 +1,13 @@
+{
+  "id": "11_floyd_warshall",
+  "kind": "example",
+  "chapter": 11,
+  "chapter_title": "최단 경로",
+  "file": "11_floyd_warshall.c",
+  "title": "floyd_warshall",
+  "site_label": "11장 최단 경로 › 책 예제 · floyd_warshall",
+  "judge": "compare",
+  "stdin": "input.txt",
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "floydWarshall"
+}

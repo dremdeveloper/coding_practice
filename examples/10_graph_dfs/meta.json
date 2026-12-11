@@ -1,0 +1,13 @@
+{
+  "id": "10_graph_dfs",
+  "kind": "example",
+  "chapter": 10,
+  "chapter_title": "그래프",
+  "file": "10_graph_dfs.c",
+  "title": "graph_dfs",
+  "site_label": "10장 그래프 › 책 예제 · graph_dfs",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "dfs"
+}

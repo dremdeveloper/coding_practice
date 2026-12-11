@@ -1,0 +1,2 @@
+extract_max: 7
+maximum: 6

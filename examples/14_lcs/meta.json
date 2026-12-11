@@ -1,0 +1,13 @@
+{
+  "id": "14_lcs",
+  "kind": "example",
+  "chapter": 14,
+  "chapter_title": "동적 계획법",
+  "file": "14_lcs.c",
+  "title": "lcs",
+  "site_label": "14장 동적 계획법 › 책 예제 · lcs",
+  "judge": "compare",
+  "stdin": null,
+  "starter": "핵심 함수 본문 비우기",
+  "blanked": "lcs"
+}
